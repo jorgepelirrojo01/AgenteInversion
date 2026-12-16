@@ -2,11 +2,11 @@
   "created_at": "2026-07-03",
   "currency": "EUR",
   "capital_inicial": 10000.0,
-  "cash": 0.5952332195782333,
+  "cash": 65.89478338896879,
   "positions": {
     "VWCE.DE": {
-      "shares": 26.31451318021582,
-      "avg_price": 166.37206890422488
+      "shares": 28.16727997863479,
+      "avg_price": 166.07922396299242
     },
     "EQQQ.DE": {
       "shares": 1.2565657781953825,
@@ -20,10 +20,6 @@
       "shares": 2.430094249212019,
       "avg_price": 308.6300048828125
     },
-    "BTC-EUR": {
-      "shares": 0.015901701524832557,
-      "avg_price": 54342.80078125
-    },
     "META": {
       "shares": 1.0293351660595351,
       "avg_price": 595.1900024414062
@@ -33,8 +29,8 @@
       "avg_price": 319.739990234375
     },
     "NVDA": {
-      "shares": 7.180380399161432,
-      "avg_price": 196.9254999589068
+      "shares": 9.696736715215785,
+      "avg_price": 176.7604968907169
     }
   },
   "transactions": [
@@ -307,6 +303,33 @@
       "price": 162.85000610351562,
       "shares": 2.57291976847494,
       "reason": "Promediar a la baja con fundamentales excepcionales: PEG=0.20, PER futuro=10.27, crecimiento beneficios +128%, margen 64%. Monopolio efectivo en chips de IA para data centers. Rotación de AMZN (fundamentales débiles) a NVDA (fundamentales excepcionales)."
+    },
+    {
+      "date": "2026-12-16",
+      "type": "sell",
+      "ticker": "BTC-EUR",
+      "amount_eur": 665.2995501693905,
+      "price": 41838.26171875,
+      "shares": 0.015901701524832557,
+      "reason": "Tendencia bajista sostenida desde ATH de oct 2025 ($126K). Bitcoin ha caído -67% desde máximos y -23% desde coste. Sin fundamentales que justifiquen el activo, capital reasignado a oportunidades con crecimiento real (NVDA con PEG 0.14 y VWCE.DE para reforzar núcleo)."
+    },
+    {
+      "date": "2026-12-16",
+      "type": "buy",
+      "ticker": "NVDA",
+      "amount_eur": 300.0,
+      "price": 119.22,
+      "shares": 2.5163563160543534,
+      "reason": "DCA en mínimos anuales ($119 vs mínimo 52s de $119.11). Fundamentales excepcionales: PEG 0.14, crecimiento ingresos +103%, margen beneficio 63%, analistas con BUY y objetivos de $250. El mercado infravalora el negocio de chips IA de NVDA; promediamos a la baja con convicción."
+    },
+    {
+      "date": "2026-12-16",
+      "type": "buy",
+      "ticker": "VWCE.DE",
+      "amount_eur": 300.0,
+      "price": 161.92,
+      "shares": 1.8527667984189724,
+      "reason": "Refuerzo del núcleo ETF global. Tras aumentar exposición a NVDA (satélite volátil), equilibramos con más peso en VWCE.DE (diversificación mundial, baja volatilidad). Precio actual 161.92 EUR, ligeramente por debajo del coste medio de entrada (166.37)."
     }
   ],
   "snapshots": [
@@ -957,6 +980,49 @@
         }
       },
       "note": "Revisión 2-dic-2026. Cartera en +3,32% (+332 EUR sobre 10.000 EUR iniciales). Distribución 50,7% núcleo (VWCE.DE+EQQQ.DE) / 49,3% satélites. Mayor preocupación: NVDA -20,5%, pero catalizadores positivos recientes (Huang reinstalado como CEO +31% desde mínimos, posible stake del gobierno EE.UU.). MSFT lidera con +22,8%. Sin cash disponible (0,60 EUR). Decisión: mantener todas las posiciones sin cambios. NVDA no se vende dado el momentum de recuperación y los catalizadores positivos inminentes."
+    },
+    {
+      "date": "2026-12-16",
+      "total_value": 9386.948316763928,
+      "cash": 65.89478338896879,
+      "positions": {
+        "VWCE.DE": {
+          "shares": 28.16727997863479,
+          "price": 161.92,
+          "value": 4560.845974140545
+        },
+        "EQQQ.DE": {
+          "shares": 1.2565657781953825,
+          "price": 591.2,
+          "value": 742.8816880691102
+        },
+        "MSFT": {
+          "shares": 1.9896970642528549,
+          "price": 422.28,
+          "value": 840.2092762926954
+        },
+        "AAPL": {
+          "shares": 2.430094249212019,
+          "price": 327.68,
+          "value": 796.2932835817944
+        },
+        "META": {
+          "shares": 1.0293351660595351,
+          "price": 657.72,
+          "value": 677.0143254206774
+        },
+        "GOOGL": {
+          "shares": 2.0861638217698553,
+          "price": 262.57,
+          "value": 547.7640346821108
+        },
+        "NVDA": {
+          "shares": 9.696736715215785,
+          "price": 119.22,
+          "value": 1156.0449511880258
+        }
+      },
+      "note": "Sesión 16/12/2026: Cartera -6.1% (9.387€). ACCIÓN 1: Venta total BTC-EUR (-23%, 665€ recuperados) - tendencia bajista secular desde ATH oct2025 sin fundamentales. ACCIÓN 2: DCA NVDA +300€ en mínimos anuales (PEG 0.14, +103% ingresos, analysts BUY, target $250) - coste medio rebajado a $176.76. ACCIÓN 3: Refuerzo VWCE.DE +300€ para equilibrar mayor peso en NVDA. Core 56.5% / Satélites 42.8%. NVDA y GOOGL en mínimos con fundamentales sólidos: mantener tesis de recuperación a medio plazo."
     }
   ]
 }
