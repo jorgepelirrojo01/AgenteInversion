@@ -2,11 +2,11 @@
   "created_at": "2026-07-03",
   "currency": "EUR",
   "capital_inicial": 10000.0,
-  "cash": 65.89478338896879,
+  "cash": 103.01979864775785,
   "positions": {
     "VWCE.DE": {
-      "shares": 28.16727997863479,
-      "avg_price": 166.07922396299242
+      "shares": 29.899981844509558,
+      "avg_price": 166.48839540730674
     },
     "EQQQ.DE": {
       "shares": 1.2565657781953825,
@@ -29,7 +29,7 @@
       "avg_price": 319.739990234375
     },
     "NVDA": {
-      "shares": 9.696736715215785,
+      "shares": 7.196736715215785,
       "avg_price": 176.7604968907169
     }
   },
@@ -330,6 +330,24 @@
       "price": 161.92,
       "shares": 1.8527667984189724,
       "reason": "Refuerzo del núcleo ETF global. Tras aumentar exposición a NVDA (satélite volátil), equilibramos con más peso en VWCE.DE (diversificación mundial, baja volatilidad). Precio actual 161.92 EUR, ligeramente por debajo del coste medio de entrada (166.37)."
+    },
+    {
+      "date": "2027-01-01",
+      "type": "sell",
+      "ticker": "NVDA",
+      "amount_eur": 337.12501525878906,
+      "price": 134.85000610351562,
+      "shares": 2.5,
+      "reason": "NVDA supera el límite del 10-12% (está al 12.9%). Recorte parcial para disciplina de gestión de riesgo. Los fundamentales siguen siendo excelentes (PEG 0.15, beneficios +108%) pero la posición sobreponderada añade riesgo innecesario con Beta 2.32."
+    },
+    {
+      "date": "2027-01-01",
+      "type": "buy",
+      "ticker": "VWCE.DE",
+      "amount_eur": 300.0,
+      "price": 173.13999938964844,
+      "shares": 1.7327018658747677,
+      "reason": "Refuerzo del núcleo con cash liberado de la reducción de NVDA. VWCE es el ancla de la cartera (diversificación global), ayuda a equilibrar la exposición núcleo/satélites y ofrece estabilidad frente a la volatilidad de los satélites individuales."
     }
   ],
   "snapshots": [
@@ -1023,6 +1041,49 @@
         }
       },
       "note": "Sesión 16/12/2026: Cartera -6.1% (9.387€). ACCIÓN 1: Venta total BTC-EUR (-23%, 665€ recuperados) - tendencia bajista secular desde ATH oct2025 sin fundamentales. ACCIÓN 2: DCA NVDA +300€ en mínimos anuales (PEG 0.14, +103% ingresos, analysts BUY, target $250) - coste medio rebajado a $176.76. ACCIÓN 3: Refuerzo VWCE.DE +300€ para equilibrar mayor peso en NVDA. Core 56.5% / Satélites 42.8%. NVDA y GOOGL en mínimos con fundamentales sólidos: mantener tesis de recuperación a medio plazo."
+    },
+    {
+      "date": "2027-01-01",
+      "total_value": 10098.7477860652,
+      "cash": 103.01979864775785,
+      "positions": {
+        "VWCE.DE": {
+          "shares": 29.899981844509558,
+          "price": 173.13999938964844,
+          "value": 5176.882838308884
+        },
+        "EQQQ.DE": {
+          "shares": 1.2565657781953825,
+          "price": 643.2000122070312,
+          "value": 808.2231238742078
+        },
+        "MSFT": {
+          "shares": 1.9896970642528549,
+          "price": 457.30999755859375,
+          "value": 909.9083595958142
+        },
+        "AAPL": {
+          "shares": 2.430094249212019,
+          "price": 337.3299865722656,
+          "value": 819.7436604560303
+        },
+        "META": {
+          "shares": 1.0293351660595351,
+          "price": 703.1300048828125,
+          "value": 723.7564403374915
+        },
+        "GOOGL": {
+          "shares": 2.0861638217698553,
+          "price": 281.25,
+          "value": 586.7335748727718
+        },
+        "NVDA": {
+          "shares": 7.196736715215785,
+          "price": 134.85000610351562,
+          "value": 970.4799899722436
+        }
+      },
+      "note": "Revisión 01/01/2027. VENTA parcial de NVDA (-2.5 acciones, €337): posición excedía el límite del 10-12% (estaba al 12.9%). Fundamentales de NVDA siguen sólidos (PEG 0.15, beneficios +108%) pero la disciplina de riesgo es prioritaria. COMPRA de VWCE.DE (+€300) para reforzar núcleo con el cash liberado. NVDA baja de 12.9% a 9.6%. GOOGL (-12%) y resto de satélites se mantienen sin cambios. Valor total: €10,098.75 (+0.99%)."
     }
   ]
 }
